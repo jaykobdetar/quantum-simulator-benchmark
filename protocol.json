@@ -1,0 +1,46 @@
+{
+  "schema": 1,
+  "widths": [
+    8,
+    12,
+    16
+  ],
+  "fixed_depth": 6,
+  "depths": [
+    4,
+    8,
+    12,
+    16
+  ],
+  "fixed_width": 12,
+  "families": {
+    "line": "development",
+    "ladder": "development",
+    "grid": "holdout",
+    "moving": "holdout"
+  },
+  "entanglement_widths": [
+    8,
+    12,
+    16
+  ],
+  "conversion_widths": [
+    8,
+    12,
+    16
+  ],
+  "per_query_ms": 300,
+  "worker_seconds": 18,
+  "memory_mib": 384,
+  "planner_goal_ms": 12,
+  "planner_repeats": 12,
+  "amplitude_atol": 2e-11,
+  "amplitude_rtol": 2e-10,
+  "conversion_error_max": 1e-10,
+  "min_relative_win": 0.15,
+  "max_relative_regression": 0.1,
+  "material_timing_floor_ms": 0.15,
+  "material_memory_floor_mib": 2,
+  "repeats": 3,
+  "address_space_mib": 1024
+}

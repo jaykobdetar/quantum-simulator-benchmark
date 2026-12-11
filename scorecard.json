@@ -1,0 +1,707 @@
+{
+  "baseline": {
+    "arm": "stock",
+    "metrics": {
+      "absolute_error_max": 5.003707553108401e-17,
+      "conversion": [
+        {
+          "direction": "encode",
+          "input_bytes": 4096,
+          "l2_error": 2.5611746968668527e-16,
+          "max_bond": 1,
+          "mps_bytes": 256,
+          "n": 8,
+          "peak_mib": 196.265625,
+          "samples": [
+            {
+              "peak_mib": 196.265625,
+              "total_ms": 0.573803
+            },
+            {
+              "peak_mib": 196.265625,
+              "total_ms": 0.411298
+            },
+            {
+              "peak_mib": 196.265625,
+              "total_ms": 0.411708
+            }
+          ],
+          "state": "product",
+          "status": "ok",
+          "total_ms": 0.411708
+        },
+        {
+          "direction": "encode",
+          "input_bytes": 4096,
+          "l2_error": 1.9004417630571785e-16,
+          "max_bond": 16,
+          "mps_bytes": 10880,
+          "n": 8,
+          "peak_mib": 196.71484375,
+          "samples": [
+            {
+              "peak_mib": 196.33984375,
+              "total_ms": 0.581044
+            },
+            {
+              "peak_mib": 196.71484375,
+              "total_ms": 0.497836
+            },
+            {
+              "peak_mib": 196.71484375,
+              "total_ms": 0.418408
+            }
+          ],
+          "state": "bell",
+          "status": "ok",
+          "total_ms": 0.497836
+        },
+        {
+          "direction": "decode",
+          "input_bytes": 4096,
+          "l2_error": 2.5611746968668527e-16,
+          "max_bond": 1,
+          "mps_bytes": 256,
+          "n": 8,
+          "peak_mib": 196.17578125,
+          "samples": [
+            {
+              "peak_mib": 196.17578125,
+              "total_ms": 0.588784
+            },
+            {
+              "peak_mib": 196.17578125,
+              "total_ms": 0.185515
+            },
+            {
+              "peak_mib": 196.17578125,
+              "total_ms": 0.181505
+            }
+          ],
+          "state": "product",
+          "status": "ok",
+          "total_ms": 0.185515
+        },
+        {
+          "direction": "decode",
+          "input_bytes": 4096,
+          "l2_error": 1.9004417630571785e-16,
+          "max_bond": 16,
+          "mps_bytes": 10880,
+          "n": 8,
+          "peak_mib": 196.81640625,
+          "samples": [
+            {
+              "peak_mib": 196.81640625,
+              "total_ms": 0.736559
+            },
+            {
+              "peak_mib": 196.81640625,
+              "total_ms": 0.183365
+            },
+            {
+              "peak_mib": 196.81640625,
+              "total_ms": 0.170516
+            }
+          ],
+          "state": "bell",
+          "status": "ok",
+          "total_ms": 0.183365
+        },
+        {
+          "direction": "encode",
+          "input_bytes": 65536,
+          "l2_error": 1.029552421811133e-15,
+          "max_bond": 1,
+          "mps_bytes": 384,
+          "n": 12,
+          "peak_mib": 196.43359375,
+          "samples": [
+            {
+              "peak_mib": 196.43359375,
+              "total_ms": 0.979682
+            },
+            {
+              "peak_mib": 196.43359375,
+              "total_ms": 0.799327
+            },
+            {
+              "peak_mib": 196.43359375,
+              "total_ms": 0.722289
+            }
+          ],
+          "state": "product",
+          "status": "ok",
+          "total_ms": 0.799327
+        },
+        {
+          "direction": "encode",
+          "input_bytes": 65536,
+          "l2_error": 1.9724042404289787e-16,
+          "max_bond": 64,
+          "mps_bytes": 174720,
+          "n": 12,
+          "peak_mib": 197.6640625,
+          "samples": [
+            {
+              "peak_mib": 196.7890625,
+              "total_ms": 1.927774
+            },
+            {
+              "peak_mib": 197.6640625,
+              "total_ms": 1.75154
+            },
+            {
+              "peak_mib": 197.6640625,
+              "total_ms": 1.695372
+            }
+          ],
+          "state": "bell",
+          "status": "ok",
+          "total_ms": 1.75154
+        },
+        {
+          "direction": "decode",
+          "input_bytes": 65536,
+          "l2_error": 1.029552421811133e-15,
+          "max_bond": 1,
+          "mps_bytes": 384,
+          "n": 12,
+          "peak_mib": 196.25390625,
+          "samples": [
+            {
+              "peak_mib": 196.25390625,
+              "total_ms": 0.855715
+            },
+            {
+              "peak_mib": 196.25390625,
+              "total_ms": 0.265122
+            },
+            {
+              "peak_mib": 196.25390625,
+              "total_ms": 0.257902
+            }
+          ],
+          "state": "product",
+          "status": "ok",
+          "total_ms": 0.265122
+        },
+        {
+          "direction": "decode",
+          "input_bytes": 65536,
+          "l2_error": 1.9724042404289787e-16,
+          "max_bond": 64,
+          "mps_bytes": 174720,
+          "n": 12,
+          "peak_mib": 197.35546875,
+          "samples": [
+            {
+              "peak_mib": 197.10546875,
+              "total_ms": 1.39563
+            },
+            {
+              "peak_mib": 197.35546875,
+              "total_ms": 0.434588
+            },
+            {
+              "peak_mib": 197.35546875,
+              "total_ms": 0.419468
+            }
+          ],
+          "state": "bell",
+          "status": "ok",
+          "total_ms": 0.434588
+        },
+        {
+          "direction": "encode",
+          "input_bytes": 1048576,
+          "l2_error": 2.2848145767353237e-15,
+          "max_bond": 1,
+          "mps_bytes": 512,
+          "n": 16,
+          "peak_mib": 201.27734375,
+          "samples": [
+            {
+              "peak_mib": 199.1328125,
+              "total_ms": 5.247411
+            },
+            {
+              "peak_mib": 201.19921875,
+              "total_ms": 4.811673
+            },
+            {
+              "peak_mib": 201.27734375,
+              "total_ms": 3.595048
+            }
+          ],
+          "state": "product",
+          "status": "ok",
+          "total_ms": 4.811673
+        },
+        {
+          "direction": "encode",
+          "input_bytes": 1048576,
+          "l2_error": 2.6939320350825413e-15,
+          "max_bond": 256,
+          "mps_bytes": 2796160,
+          "n": 16,
+          "peak_mib": 210.40625,
+          "samples": [
+            {
+              "peak_mib": 204.2578125,
+              "total_ms": 73.468221
+            },
+            {
+              "peak_mib": 210.40625,
+              "total_ms": 67.073694
+            },
+            {
+              "peak_mib": 210.40625,
+              "total_ms": 65.07254
+            }
+          ],
+          "state": "bell",
+          "status": "ok",
+          "total_ms": 67.073694
+        },
+        {
+          "direction": "decode",
+          "input_bytes": 1048576,
+          "l2_error": 2.2848145767353237e-15,
+          "max_bond": 1,
+          "mps_bytes": 512,
+          "n": 16,
+          "peak_mib": 201.62109375,
+          "samples": [
+            {
+              "peak_mib": 199.53515625,
+              "total_ms": 1.750981
+            },
+            {
+              "peak_mib": 201.53515625,
+              "total_ms": 0.492526
+            },
+            {
+              "peak_mib": 201.62109375,
+              "total_ms": 0.433728
+            }
+          ],
+          "state": "product",
+          "status": "ok",
+          "total_ms": 0.492526
+        },
+        {
+          "direction": "decode",
+          "input_bytes": 1048576,
+          "l2_error": 2.6939320350825413e-15,
+          "max_bond": 256,
+          "mps_bytes": 2796160,
+          "n": 16,
+          "peak_mib": 210.09375,
+          "samples": [
+            {
+              "peak_mib": 205.46875,
+              "total_ms": 10.124114
+            },
+            {
+              "peak_mib": 210.09375,
+              "total_ms": 8.47202
+            },
+            {
+              "peak_mib": 210.09375,
+              "total_ms": 9.117283
+            }
+          ],
+          "state": "bell",
+          "status": "ok",
+          "total_ms": 9.117283
+        }
+      ],
+      "edit_sequence_median_ms": 268.682975,
+      "entanglement_middle_cut_bits": 8,
+      "heldout_sequences_ms": {
+        "edit.46021": 256.585419,
+        "edit.57043": 412.056246,
+        "edit.65003": 215.094609,
+        "edit.76031": 280.780531
+      },
+      "holdout_coverage": 1.0,
+      "normalized_error_max": 2.033890462406559e-06,
+      "peak_process_mib": 211.08203125,
+      "sampled_depth_by_family": {
+        "grid": 16,
+        "ladder": 16,
+        "line": 16,
+        "moving": 16
+      },
+      "sampled_width_by_family": {
+        "grid": 16,
+        "ladder": 16,
+        "line": 16,
+        "moving": 16
+      },
+      "successful_cases": 71,
+      "total_cases": 71
+    }
+  },
+  "candidate": {
+    "arm": "reuse",
+    "metrics": {
+      "absolute_error_max": 5.647850449853784e-17,
+      "conversion": [
+        {
+          "direction": "encode",
+          "input_bytes": 4096,
+          "l2_error": 2.5611746968668527e-16,
+          "max_bond": 1,
+          "mps_bytes": 256,
+          "n": 8,
+          "peak_mib": 196.265625,
+          "samples": [
+            {
+              "peak_mib": 196.265625,
+              "total_ms": 0.573803
+            },
+            {
+              "peak_mib": 196.265625,
+              "total_ms": 0.411298
+            },
+            {
+              "peak_mib": 196.265625,
+              "total_ms": 0.411708
+            }
+          ],
+          "state": "product",
+          "status": "ok",
+          "total_ms": 0.411708
+        },
+        {
+          "direction": "encode",
+          "input_bytes": 4096,
+          "l2_error": 1.9004417630571785e-16,
+          "max_bond": 16,
+          "mps_bytes": 10880,
+          "n": 8,
+          "peak_mib": 196.71484375,
+          "samples": [
+            {
+              "peak_mib": 196.33984375,
+              "total_ms": 0.581044
+            },
+            {
+              "peak_mib": 196.71484375,
+              "total_ms": 0.497836
+            },
+            {
+              "peak_mib": 196.71484375,
+              "total_ms": 0.418408
+            }
+          ],
+          "state": "bell",
+          "status": "ok",
+          "total_ms": 0.497836
+        },
+        {
+          "direction": "decode",
+          "input_bytes": 4096,
+          "l2_error": 2.5611746968668527e-16,
+          "max_bond": 1,
+          "mps_bytes": 256,
+          "n": 8,
+          "peak_mib": 196.17578125,
+          "samples": [
+            {
+              "peak_mib": 196.17578125,
+              "total_ms": 0.588784
+            },
+            {
+              "peak_mib": 196.17578125,
+              "total_ms": 0.185515
+            },
+            {
+              "peak_mib": 196.17578125,
+              "total_ms": 0.181505
+            }
+          ],
+          "state": "product",
+          "status": "ok",
+          "total_ms": 0.185515
+        },
+        {
+          "direction": "decode",
+          "input_bytes": 4096,
+          "l2_error": 1.9004417630571785e-16,
+          "max_bond": 16,
+          "mps_bytes": 10880,
+          "n": 8,
+          "peak_mib": 196.81640625,
+          "samples": [
+            {
+              "peak_mib": 196.81640625,
+              "total_ms": 0.736559
+            },
+            {
+              "peak_mib": 196.81640625,
+              "total_ms": 0.183365
+            },
+            {
+              "peak_mib": 196.81640625,
+              "total_ms": 0.170516
+            }
+          ],
+          "state": "bell",
+          "status": "ok",
+          "total_ms": 0.183365
+        },
+        {
+          "direction": "encode",
+          "input_bytes": 65536,
+          "l2_error": 1.029552421811133e-15,
+          "max_bond": 1,
+          "mps_bytes": 384,
+          "n": 12,
+          "peak_mib": 196.43359375,
+          "samples": [
+            {
+              "peak_mib": 196.43359375,
+              "total_ms": 0.979682
+            },
+            {
+              "peak_mib": 196.43359375,
+              "total_ms": 0.799327
+            },
+            {
+              "peak_mib": 196.43359375,
+              "total_ms": 0.722289
+            }
+          ],
+          "state": "product",
+          "status": "ok",
+          "total_ms": 0.799327
+        },
+        {
+          "direction": "encode",
+          "input_bytes": 65536,
+          "l2_error": 1.9724042404289787e-16,
+          "max_bond": 64,
+          "mps_bytes": 174720,
+          "n": 12,
+          "peak_mib": 197.6640625,
+          "samples": [
+            {
+              "peak_mib": 196.7890625,
+              "total_ms": 1.927774
+            },
+            {
+              "peak_mib": 197.6640625,
+              "total_ms": 1.75154
+            },
+            {
+              "peak_mib": 197.6640625,
+              "total_ms": 1.695372
+            }
+          ],
+          "state": "bell",
+          "status": "ok",
+          "total_ms": 1.75154
+        },
+        {
+          "direction": "decode",
+          "input_bytes": 65536,
+          "l2_error": 1.029552421811133e-15,
+          "max_bond": 1,
+          "mps_bytes": 384,
+          "n": 12,
+          "peak_mib": 196.25390625,
+          "samples": [
+            {
+              "peak_mib": 196.25390625,
+              "total_ms": 0.855715
+            },
+            {
+              "peak_mib": 196.25390625,
+              "total_ms": 0.265122
+            },
+            {
+              "peak_mib": 196.25390625,
+              "total_ms": 0.257902
+            }
+          ],
+          "state": "product",
+          "status": "ok",
+          "total_ms": 0.265122
+        },
+        {
+          "direction": "decode",
+          "input_bytes": 65536,
+          "l2_error": 1.9724042404289787e-16,
+          "max_bond": 64,
+          "mps_bytes": 174720,
+          "n": 12,
+          "peak_mib": 197.35546875,
+          "samples": [
+            {
+              "peak_mib": 197.10546875,
+              "total_ms": 1.39563
+            },
+            {
+              "peak_mib": 197.35546875,
+              "total_ms": 0.434588
+            },
+            {
+              "peak_mib": 197.35546875,
+              "total_ms": 0.419468
+            }
+          ],
+          "state": "bell",
+          "status": "ok",
+          "total_ms": 0.434588
+        },
+        {
+          "direction": "encode",
+          "input_bytes": 1048576,
+          "l2_error": 2.2848145767353237e-15,
+          "max_bond": 1,
+          "mps_bytes": 512,
+          "n": 16,
+          "peak_mib": 201.27734375,
+          "samples": [
+            {
+              "peak_mib": 199.1328125,
+              "total_ms": 5.247411
+            },
+            {
+              "peak_mib": 201.19921875,
+              "total_ms": 4.811673
+            },
+            {
+              "peak_mib": 201.27734375,
+              "total_ms": 3.595048
+            }
+          ],
+          "state": "product",
+          "status": "ok",
+          "total_ms": 4.811673
+        },
+        {
+          "direction": "encode",
+          "input_bytes": 1048576,
+          "l2_error": 2.6939320350825413e-15,
+          "max_bond": 256,
+          "mps_bytes": 2796160,
+          "n": 16,
+          "peak_mib": 210.40625,
+          "samples": [
+            {
+              "peak_mib": 204.2578125,
+              "total_ms": 73.468221
+            },
+            {
+              "peak_mib": 210.40625,
+              "total_ms": 67.073694
+            },
+            {
+              "peak_mib": 210.40625,
+              "total_ms": 65.07254
+            }
+          ],
+          "state": "bell",
+          "status": "ok",
+          "total_ms": 67.073694
+        },
+        {
+          "direction": "decode",
+          "input_bytes": 1048576,
+          "l2_error": 2.2848145767353237e-15,
+          "max_bond": 1,
+          "mps_bytes": 512,
+          "n": 16,
+          "peak_mib": 201.62109375,
+          "samples": [
+            {
+              "peak_mib": 199.53515625,
+              "total_ms": 1.750981
+            },
+            {
+              "peak_mib": 201.53515625,
+              "total_ms": 0.492526
+            },
+            {
+              "peak_mib": 201.62109375,
+              "total_ms": 0.433728
+            }
+          ],
+          "state": "product",
+          "status": "ok",
+          "total_ms": 0.492526
+        },
+        {
+          "direction": "decode",
+          "input_bytes": 1048576,
+          "l2_error": 2.6939320350825413e-15,
+          "max_bond": 256,
+          "mps_bytes": 2796160,
+          "n": 16,
+          "peak_mib": 210.09375,
+          "samples": [
+            {
+              "peak_mib": 205.46875,
+              "total_ms": 10.124114
+            },
+            {
+              "peak_mib": 210.09375,
+              "total_ms": 8.47202
+            },
+            {
+              "peak_mib": 210.09375,
+              "total_ms": 9.117283
+            }
+          ],
+          "state": "bell",
+          "status": "ok",
+          "total_ms": 9.117283
+        }
+      ],
+      "edit_sequence_median_ms": 164.1958315,
+      "entanglement_middle_cut_bits": 8,
+      "heldout_sequences_ms": {
+        "edit.46021": 155.546121,
+        "edit.57043": 229.559311,
+        "edit.65003": 101.218845,
+        "edit.76031": 172.845542
+      },
+      "holdout_coverage": 1.0,
+      "normalized_error_max": 2.2010293685275054e-06,
+      "peak_process_mib": 203.6640625,
+      "sampled_depth_by_family": {
+        "grid": 16,
+        "ladder": 16,
+        "line": 16,
+        "moving": 16
+      },
+      "sampled_width_by_family": {
+        "grid": 16,
+        "ladder": 16,
+        "line": 16,
+        "moving": 16
+      },
+      "successful_cases": 71,
+      "total_cases": 71
+    }
+  },
+  "conversion_note": "Both planner arms use the same measured Quimb converter. No relative conversion claim.",
+  "judgment": "manual: no composite score, no automated winner",
+  "measured_improvement_flags": [
+    "held-out full sequence latency"
+  ],
+  "measured_regression_flags": [
+    "depth.ladder.12.8: time",
+    "edit.16017.rewire: time",
+    "edit.27179.rewire: time",
+    "edit.39017.base: time",
+    "edit.39017.rewire: time",
+    "edit.46021.rewire: time",
+    "edit.76031.rewire: time"
+  ],
+  "unresolved_cases": []
+}
